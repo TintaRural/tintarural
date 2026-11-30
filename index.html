@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tinta Rural | Agencia de marketing agropecuario en Argentina y Latinoamérica</title>
+<meta name="description" content="Agencia de marketing agropecuario en Argentina y Latinoamérica. Redes, contenido técnico, reels, diseño web, branding, gráfica y eventos para todo el agro, y equipo local para marcas internacionales que llegan a la región.">
+<link rel="canonical" href="https://tintarural.com.ar/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Tinta Rural">
+<meta name="theme-color" content="#0f3834">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:locale:alternate" content="es_LA">
+<meta property="og:site_name" content="Tinta Rural">
+<meta property="og:title" content="Tinta Rural | Agencia de marketing agropecuario">
+<meta property="og:description" content="Redes, contenido técnico, diseño web, branding y gráfica para todo el agro. Agencia local en Latinoamérica para marcas internacionales.">
+<meta property="og:url" content="https://tintarural.com.ar/">
+<meta property="og:image" content="https://tintarural.com.ar/img/og-tinta-rural.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tinta Rural, agencia de marketing agropecuaria">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tinta Rural | Agencia de marketing agropecuario">
+<meta name="twitter:description" content="Redes, contenido técnico, diseño web, branding y gráfica para empresas del agro.">
+<meta name="twitter:image" content="https://tintarural.com.ar/img/og-tinta-rural.jpg">
+<link rel="preload" href="fonts/FilsonPro-Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="180x180" href="img/favicon-180.png">
+<link rel="apple-touch-icon" href="img/favicon-180.png">
+<style>
+/* VOICE  profesional y técnica, cercana; cada sección muestra trabajo real
+   IDEA   una carpeta de portfolio de campo: papel claro, fotos de trabajo, tinta verde que firma
+   PICTURE fotos y video reales de grabaciones, stands, banners y CONIL
+   COLOUR blanco + salvia de base; verde oscuro solo en CONIL y pie; amarillo para la acción
+   TYPE   Filson Pro, contraste bold + light en títulos
+   LAYOUT bandas completas, grillas de fotos que cortan el ritmo de texto */
+@font-face{font-family:Filson;src:url(fonts/FilsonPro-Light.woff) format("woff"),url(fonts/FilsonPro-Light.otf) format("opentype");font-weight:300;font-display:swap}
+@font-face{font-family:Filson;src:url(fonts/FilsonPro-Regular.woff) format("woff"),url(fonts/FilsonPro-Regular.otf) format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:Filson;src:url(fonts/FilsonPro-Medium.woff) format("woff"),url(fonts/FilsonPro-Medium.otf) format("opentype");font-weight:500;font-display:swap}
+@font-face{font-family:Filson;src:url(fonts/FilsonPro-Bold.woff) format("woff"),url(fonts/FilsonPro-Bold.otf) format("opentype");font-weight:700;font-display:swap}
+:root{color-scheme:light;--osc:#0f3834;--med:#388341;--acc:#87f394;--sal:#e5ede0;--sal2:#f2f6ef;--ama:#ffd628;--ink:#1b1b1b;--mut:#4d5a55;--line:#d5dfd0;--r:18px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.55 Filson,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{margin:0;letter-spacing:-.025em;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,52px);font-weight:700}
+h2 span,h1 span{font-weight:300}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(56px,8vw,112px) max(5vw,18px)}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mut);max-width:60ch}
+.head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:clamp(32px,5vw,56px)}
+.tag{display:inline-block;font-size:14px;font-weight:500;color:var(--med);margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font:500 16px Filson,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--med);outline-offset:3px}
+.b-ama{background:var(--ama);color:var(--osc)}
+.b-line{border:1.5px solid var(--osc);color:var(--osc);background:transparent}
+.b-osc{background:var(--osc);color:#fff}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:24px;padding:12px max(5vw,18px);max-width:none}
+nav .logo img{height:44px;width:auto}
+nav ul{display:flex;gap:28px;list-style:none;margin:0 0 0 auto;padding:0}
+nav ul a{text-decoration:none;font-weight:500;font-size:16px}
+nav ul a:hover{color:var(--med)}
+.menu{display:none;margin-left:auto;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.menu i{display:block;height:2px;background:var(--osc);margin:6px 8px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding-bottom:0}
+.hero .iso{position:absolute;right:-90px;top:-60px;width:420px;opacity:.07;pointer-events:none}
+.hero h1{font-size:clamp(46px,7.4vw,104px);font-weight:700}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px 56px;align-items:end;position:relative}
+.hero .side{display:grid;gap:24px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.media{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:14px;margin-top:clamp(36px,5vw,60px);height:clamp(260px,34vw,460px)}
+.media>*{border-radius:var(--r);overflow:hidden;position:relative;background:var(--sal)}
+.media img,.media video{width:100%;height:100%;object-fit:cover}
+.media .big{transform:translateY(-28px)}
+.media img{object-position:top}
+.media .phone{background:#0f3834;padding:10px;border-radius:30px}
+.media .phone img{border-radius:22px;object-position:center 20%}
+.phone .stat{top:auto;bottom:18px;right:18px}
+.phone .chip{display:none}
+.play{position:absolute;left:50%;top:50%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:rgba(255,255,255,.92);box-shadow:0 10px 30px -8px rgba(0,0,0,.4)}
+.play::after{content:"";position:absolute;left:29px;top:22px;border-left:20px solid var(--osc);border-top:14px solid transparent;border-bottom:14px solid transparent}
+.chip{position:absolute;left:14px;bottom:14px;background:#fff;color:var(--osc);font-size:14px;font-weight:500;padding:8px 14px;border-radius:999px}
+.stat{position:absolute;right:14px;top:14px;background:var(--ama);color:var(--osc);padding:12px 16px;border-radius:14px;max-width:210px;font-size:14px;line-height:1.3}
+.stat b{display:block;font-size:30px;line-height:1}
+
+/* rubros */
+.rubros{background:var(--sal);overflow:hidden;padding:18px 0;margin-top:clamp(28px,4vw,48px)}
+.track{display:flex;gap:40px;width:max-content;animation:mq 40s linear infinite;font-size:clamp(18px,2vw,24px);font-weight:500;color:var(--osc)}
+.track span{display:inline-flex;align-items:center}
+.track span::after{content:"";display:inline-block;width:.8em;height:1.4em;margin-left:40px;background:url(img/isotipo.png) center/contain no-repeat}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* clientes */
+.clientes{padding-block:clamp(40px,6vw,72px)}
+.clientes p{text-align:center;color:var(--mut);margin-bottom:28px}
+.logos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px 36px;align-items:center}
+.logos img{margin:0 auto;width:100%;max-height:64px;object-fit:contain;filter:grayscale(1);opacity:.7;transition:.3s}
+.logos img:hover{filter:none;opacity:1}
+
+
+/* redes */
+.redes{padding-bottom:clamp(56px,8vw,112px)}
+.feedwrap{position:relative;margin-inline:calc(-1 * max(5vw,16px))}
+.feed{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px max(5vw,16px,calc((100% - 1240px)/2)) 24px;scroll-padding-inline:max(5vw,16px,calc((100% - 1240px)/2));scrollbar-width:none}
+.feed::-webkit-scrollbar{display:none}
+.post{flex:0 0 clamp(220px,22vw,280px);scroll-snap-align:start;margin:0}
+.post .pic{border-radius:16px;overflow:hidden;aspect-ratio:4/5;background:var(--sal);position:relative;box-shadow:0 18px 36px -24px rgba(15,56,52,.6)}
+.post img{width:100%;height:100%;object-fit:cover;object-position:top}
+.post .badge{position:absolute;top:12px;left:12px;background:rgba(15,56,52,.85);color:#fff;font-size:13px;font-weight:500;padding:5px 12px;border-radius:999px}
+.post figcaption{padding:12px 4px 0;display:grid;gap:2px}
+.post figcaption b{font-size:16px}
+.post figcaption span{font-size:14px;color:var(--mut)}
+.feed{align-items:flex-start}
+.feednav{display:flex;gap:10px;justify-content:flex-end;padding:0 max(5vw,16px,calc((100% - 1240px)/2))}
+.feednav button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--osc);background:#fff;color:var(--osc);font-size:24px;cursor:pointer}
+.feednav button:hover{background:var(--osc);color:#fff}
+.rgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:18px;margin-top:clamp(28px,4vw,48px)}
+.incl{background:var(--sal);border-radius:var(--r);padding:clamp(24px,3vw,36px)}
+.incl h3{font-size:24px;margin-bottom:16px}
+.incl ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px}
+.incl li{display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:start;font-size:16px}
+.rnums{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.rnums .num{background:var(--sal2)}
+
+/* faq */
+.fqs{display:grid;gap:12px;max-width:900px}
+.fq{border:1.5px solid var(--line);border-radius:14px;background:#fff}
+.fq summary{cursor:pointer;list-style:none;padding:20px 56px 20px 24px;font-weight:500;font-size:18px;position:relative;min-height:44px}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:26px;color:var(--med)}
+.fq[open] summary::after{content:"–"}
+.fq p{padding:0 24px 22px;color:var(--mut)}
+
+/* internacional */
+.intl{background:#fff}
+.intl-lead{display:grid;gap:12px}
+.en{font-size:15px;color:var(--med);font-weight:500}
+.igrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.ic{background:var(--sal);border-radius:var(--r);padding:26px 24px;display:grid;gap:10px;align-content:start}
+.ic svg{width:40px;height:40px}
+.ic h3{font-size:21px}
+.ic p{color:var(--mut);font-size:16px}
+.ictas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+/* servicios */
+.serv{background:var(--sal2)}
+.sgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.card{background:#fff;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:4/3;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .ph img{transform:scale(1.04)}
+.card .tx{padding:22px 24px 26px;display:grid;gap:8px}
+.card h3{font-size:22px}
+.card p{color:var(--mut);font-size:16px}
+.card.wide{grid-column:span 2}
+.card.wide .ph{aspect-ratio:16/8}
+.mas{margin-top:18px;background:#fff;border-radius:var(--r);padding:clamp(24px,3vw,36px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 36px}
+.mas div{display:grid;grid-template-columns:28px 1fr;gap:4px 12px}
+.mas svg{grid-row:span 2;margin-top:2px}
+.mas b{font-weight:700;font-size:18px}
+.mas span{color:var(--mut);font-size:15px}
+
+/* proceso */
+.pasos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;counter-reset:p;position:relative}
+.pasos li{list-style:none;padding:28px 20px 0 0;border-top:2px solid var(--osc);position:relative}
+.pasos li::before{content:"";position:absolute;top:-9px;left:0;width:16px;height:16px;border-radius:50%;background:var(--ama);border:2px solid var(--osc)}
+.pasos b{display:block;font-size:22px;margin-bottom:6px}
+.pasos span{color:var(--mut);font-size:16px}
+.pasos{padding:0;margin:0}
+
+/* webs */
+.webs{background:var(--sal)}
+.wgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.brw{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px -24px rgba(15,56,52,.45);text-decoration:none;display:block;transition:transform .3s}
+.brw:hover{transform:translateY(-4px)}
+.brw .bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#f4f6f3;border-bottom:1px solid var(--line);font-size:13px;color:var(--mut)}
+.brw .bar i{width:10px;height:10px;border-radius:50%;background:#d0d7cd}
+.brw .bar em{font-style:normal;margin-left:10px;background:#fff;border-radius:999px;padding:3px 12px;flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.brw img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.brw .cap{display:flex;justify-content:space-between;gap:12px;padding:16px 18px;font-weight:500}
+.brw .cap span{color:var(--med)}
+.brw.dark{background:#000}
+.brw.dark img{object-fit:contain;background:#000}
+.brw.dark .cap{color:#fff}
+
+/* conil */
+.conil{background:var(--osc);color:#fff;position:relative;overflow:hidden}
+.conil .tag{color:var(--acc)}
+.conil .lead{color:#c9d9d4}
+.conil .iso{position:absolute;left:-120px;bottom:-120px;width:460px;opacity:.06;filter:brightness(10)}
+.cg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(150px,17vw,230px);gap:12px;position:relative}
+.cg button{all:unset;cursor:zoom-in;border-radius:14px;overflow:hidden;position:relative}
+.cg img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.cg button:hover img{transform:scale(1.05)}
+.cg .a{grid-column:span 2;grid-row:span 2}
+.cg .b{grid-column:span 2}
+.cg .f{grid-column:1/-1;grid-row:span 2}
+.hits{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.hits span{border:1px solid rgba(135,243,148,.45);color:var(--acc);border-radius:999px;padding:8px 16px;font-size:15px}
+
+/* galeria */
+.filtros{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.filtros button{min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:500 15px Filson,sans-serif;cursor:pointer;color:var(--ink)}
+.filtros button[aria-pressed=true]{background:var(--osc);border-color:var(--osc);color:#fff}
+.gal{columns:4 260px;column-gap:14px}
+.gi{break-inside:avoid;margin:0 0 14px;border-radius:14px;overflow:hidden;position:relative;background:var(--sal);cursor:zoom-in}
+.gi img,.gi video{width:100%;height:auto}
+.gi figcaption{position:absolute;left:10px;bottom:10px;right:10px;background:rgba(255,255,255,.94);border-radius:10px;padding:8px 12px;font-size:14px;line-height:1.3}
+.gi figcaption b{display:block;font-size:15px}
+.gi.hide{display:none}
+.gi.vid{cursor:default}
+
+/* resultados */
+.res{background:var(--sal2)}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.num{background:#fff;border-radius:var(--r);padding:28px 24px}
+.num b{display:block;font-size:clamp(34px,3.6vw,50px);white-space:nowrap;font-weight:700;color:var(--osc);letter-spacing:-.03em;line-height:1;margin-bottom:12px}
+.num span{color:var(--mut);font-size:16px}
+.num.y{background:var(--ama)}
+.num.y span{color:var(--osc)}
+.fuente{font-size:13px;color:var(--mut);margin-top:16px}
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px}
+.q{background:#fff;border-radius:var(--r);padding:28px 26px;position:relative}
+.q::before{content:"“";font-size:80px;line-height:.6;color:var(--med);display:block;height:34px}
+.q p{font-size:17px}
+.q small{display:block;margin-top:14px;color:var(--osc);font-size:15px;font-weight:700}
+
+/* equipo */
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pers{border:1.5px solid var(--line);border-radius:var(--r);padding:28px 26px;display:grid;gap:10px;align-content:start}
+.pers .av{width:64px;height:64px;border-radius:50%;background:var(--sal);display:grid;place-items:center;font-weight:700;font-size:22px;color:var(--osc)}
+.pers em{font-style:normal;font-size:14px;font-weight:500;color:var(--med)}
+.pers h3{font-size:26px}
+.pers p{color:var(--mut)}
+
+/* contacto */
+.contacto{background:var(--sal)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.datos{display:grid;gap:18px;margin-top:28px}
+.agenda{background:#fff;border-radius:var(--r);padding:clamp(20px,2.6vw,30px);display:grid;gap:16px}
+.ag-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px}
+.ag-top b{font-size:22px}.ag-top span{color:var(--mut);font-size:15px}
+.cal{border-radius:12px;overflow:hidden;background:var(--sal2);min-height:620px;position:relative}
+.cal iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.agenda .btn{justify-self:start}
+.datos{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr) minmax(0,1fr)}
+
+.datos div{display:grid;gap:2px}
+.datos small{color:var(--mut);font-size:14px}
+.datos a{font-size:17px;overflow-wrap:anywhere;font-weight:500;text-decoration:none}
+form{background:#fff;border-radius:var(--r);padding:clamp(22px,3vw,36px);display:grid;gap:16px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:grid;gap:6px;font-size:15px;font-weight:500}
+input,select,textarea{font:400 16px Filson,sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);min-height:48px}
+textarea{min-height:120px;resize:vertical}
+.nota{font-size:14px;color:var(--mut)}
+
+footer{background:var(--osc);color:#c9d9d4;padding:48px max(5vw,18px) 32px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:center}
+footer img{height:56px;width:auto}
+footer ul{display:flex;flex-wrap:wrap;gap:22px;list-style:none;margin:0;padding:0}
+footer a{text-decoration:none}
+footer a:hover{color:var(--acc)}
+footer .cr{width:100%;font-size:14px;border-top:1px solid rgba(255,255,255,.12);padding-top:20px;margin-top:8px}
+
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.4)}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:50;background:rgba(8,26,24,.92);display:none;place-items:center;padding:24px}
+.lb.on{display:grid}
+.lb img{max-height:84vh;max-width:min(1400px,92vw);border-radius:10px}
+.lb p{color:#fff;text-align:center;margin-top:12px}
+.lb button{position:absolute;background:rgba(255,255,255,.12);border:0;color:#fff;width:48px;height:48px;border-radius:50%;font-size:24px;cursor:pointer}
+.lb .x{top:18px;right:18px}.lb .pv{left:18px;top:50%}.lb .nx{right:18px;top:50%}
+
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:980px){
+  .head,.hero .top,.cgrid{grid-template-columns:1fr}
+  .logos{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .sgrid,.mas{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pasos{grid-template-columns:1fr;gap:0;border-left:2px solid var(--osc);margin-left:8px}
+  .pasos li{border-top:0;padding:0 0 26px 28px}
+  .pasos li::before{left:-9px;top:2px}
+  .quotes,.team,.wgrid,.rgrid{grid-template-columns:1fr}
+  .igrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cg{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:820px){
+  nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);padding:8px max(5vw,18px) 16px}
+  nav ul.open{display:flex}
+  nav ul a{display:block;padding:12px 0}
+  nav .btn{display:none}
+  .menu{display:block}
+}
+@media(max-width:600px){
+  body{font-size:16px}
+  .media{grid-template-columns:1fr 1fr;height:auto}
+  .media>*{aspect-ratio:3/4}
+  .media .big{grid-column:span 2;aspect-ratio:16/10;transform:none;order:-1}
+  .logos{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  .sgrid,.mas,.wgrid,.row,.datos,.incl ul,.igrid{grid-template-columns:1fr}
+  .media .phone{aspect-ratio:3/4}
+  .num b{font-size:28px}
+  .num{padding:20px 16px}
+  .card.wide{grid-column:auto}
+  .card.wide .ph{aspect-ratio:4/3}
+  .cg .a,.cg .b,.cg .f{grid-column:span 2}
+.cg .f{grid-column:1/-1;grid-row:span 2}
+  .gal{columns:2 140px;column-gap:10px}
+  .gi figcaption{display:none}
+}
+@media(prefers-reduced-motion:reduce){.track{animation:none}.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": [
+    "Organization",
+    "ProfessionalService"
+   ],
+   "@id": "https://tintarural.com.ar/#org",
+   "name": "Tinta Rural",
+   "alternateName": "Tinta Rural Agencia de Marketing",
+   "description": "Agencia de marketing agropecuario en Argentina y Latinoamérica: gestión de redes, contenido técnico, diseño web, branding, gráfica y cobertura de eventos para empresas de todo el agro, y agencia local para marcas internacionales que llegan a la región.",
+   "url": "https://tintarural.com.ar/",
+   "logo": "https://tintarural.com.ar/img/tr-logo-color.png",
+   "image": "https://tintarural.com.ar/img/og-tinta-rural.jpg",
+   "telephone": "+54 351 2164629",
+   "email": "lara@tintarural.com.ar",
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "Argentina"
+    },
+    {
+     "@type": "Place",
+     "name": "Latinoamérica"
+    }
+   ],
+   "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "AR"
+   },
+   "knowsAbout": [
+    "marketing agropecuario",
+    "marketing para el agro",
+    "gestión de redes sociales",
+    "contenido técnico agropecuario",
+    "ganadería",
+    "lechería",
+    "producción porcina",
+    "avicultura",
+    "nutrición animal",
+    "sanidad animal",
+    "diseño web",
+    "branding",
+    "marketing agropecuario en Latinoamérica",
+    "lanzamiento de marcas internacionales en Argentina",
+    "localización de contenido técnico agropecuario"
+   ],
+   "founder": [
+    {
+     "@type": "Person",
+     "name": "Laura Galotta",
+     "jobTitle": "Dirección técnica",
+     "description": "Veterinaria y doctora en Ciencias Veterinarias"
+    },
+    {
+     "@type": "Person",
+     "name": "Lara León",
+     "jobTitle": "Dirección de cuentas y estrategia",
+     "description": "Especialista en marketing agropecuario"
+    },
+    {
+     "@type": "Person",
+     "name": "Yazmín Cid",
+     "jobTitle": "Dirección gráfica y audiovisual",
+     "description": "Diseñadora gráfica, especialista en comunicación visual agropecuaria"
+    }
+   ],
+   "sameAs": [
+    "https://www.instagram.com/tintarural/",
+    "https://www.facebook.com/tintarural",
+    "https://www.linkedin.com/company/tinta-rural/",
+    "https://www.youtube.com/channel/UC0whoirc7fF19MNq-j4soAA"
+   ],
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+54 351 2164629",
+    "contactType": "sales",
+    "availableLanguage": "es"
+   },
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Servicios de marketing agropecuario",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Gestión de redes sociales"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Contenido técnico y reels"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Estrategia y consultoría"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Publicidad digital en Meta y Google"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Diseño y desarrollo web"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Branding"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Gráfica y stands para exposiciones"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Cobertura de eventos"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Fotografía y video"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Email marketing"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Lead magnets"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Métricas y reportes"
+      }
+     }
+    ]
+   },
+   "slogan": "Comunicación agro que se convierte en resultados"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://tintarural.com.ar/#web",
+   "url": "https://tintarural.com.ar/",
+   "name": "Tinta Rural",
+   "inLanguage": "es-AR",
+   "publisher": {
+    "@id": "https://tintarural.com.ar/#org"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Qué es Tinta Rural?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tinta Rural es una agencia de marketing agropecuario de Argentina. Combina conocimiento técnico del sector con estrategia de marketing digital y diseño, para que las empresas del agro comuniquen con claridad y consigan resultados medibles."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué servicios ofrece una agencia de marketing agropecuario como Tinta Rural?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Gestión de redes sociales, contenido técnico y reels, estrategia y consultoría, publicidad digital en Meta y Google, diseño y desarrollo web, branding, gráfica para exposiciones y stands, catálogos impresos, email marketing, lead magnets, fotografía y video, cobertura de eventos y reportes de métricas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Con qué rubros del agro trabajan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Trabajamos para todo el agro: ganadería de carne, lechería, producción porcina, avicultura, nutrición animal, sanidad animal, genética, animales de compañía y agricultura, entre otros. Si tu empresa produce, vende o enseña algo para el campo, podemos comunicarlo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Trabajan con empresas internacionales que quieren llegar a Latinoamérica?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Somos la agencia local de marcas que llegan a Argentina y Latinoamérica con productos para el agro: adaptamos su comunicación global al productor de la región, en español y con rigor técnico, y nos encargamos de las redes, la pauta, la gráfica y los eventos en el territorio."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo cuidan la calidad técnica del contenido?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cada pieza pasa por un equipo interdisciplinario. La información técnica la valida nuestra dirección técnica, a cargo de la Dra. Laura Galotta, veterinaria y doctora en Ciencias Veterinarias; la estrategia y el diseño se trabajan en conjunto para que el mensaje sea claro, preciso y útil para el productor, sin simplificar de más."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo se mide el trabajo en redes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cada mes entregamos un reporte con alcance, reproducciones, interacciones y crecimiento de seguidores, medidos con Metricool, junto con lo que funcionó y los próximos pasos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo empiezo a trabajar con Tinta Rural?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Agendá una reunión de 30 minutos desde esta página o escribinos por WhatsApp al +54 351 2164629. Hacemos un diagnóstico de tu marca y te enviamos una propuesta a medida."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<nav aria-label="Principal">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Tinta Rural, inicio"><img src="img/tr-logo-color.png" alt="Tinta Rural · Agencia de Marketing"></a>
+    <ul id="nav">
+      <li><a href="#redes">Redes</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#internacional">Internacional</a></li>
+      <li><a href="#webs">Sitios web</a></li>
+      <li><a href="#conil">Coberturas</a></li>
+      <li><a href="#grafica">Gráfica</a></li>
+      <li><a href="#resultados">Resultados</a></li>
+      <li><a href="#equipo">Equipo</a></li>
+    </ul>
+    <a class="btn b-osc" href="#agenda">Agendá una reunión</a>
+    <button class="menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
+  </div>
+</nav>
+
+<header class="band hero" id="inicio">
+  <img class="iso" src="img/favicon.png" alt="">
+  <div class="wrap">
+    <div class="top">
+      <h1>Agencia de marketing <span>agropecuaria.</span></h1>
+      <div class="side">
+        <p class="lead">Gestionamos las redes de empresas del agro: estrategia, contenido técnico, reels y diseño que el productor entiende y comparte. Y todo lo que la marca necesita alrededor.</p>
+        <div class="ctas">
+          <a class="btn b-ama" href="https://api.whatsapp.com/send/?phone=5493512164629">Hablemos por WhatsApp</a>
+          <a class="btn b-line" href="#agenda">Agendá una reunión</a>
+        </div>
+      </div>
+    </div>
+    <div class="media">
+      <div><img src="img/redes/adl-ubre.jpg" alt="Carrusel educativo sobre la formación de la ubre"><span class="chip">Posts que educan</span></div>
+      <div class="big phone">
+        <img src="img/redes/after-moscas.jpg" alt="Portada de reel técnico sobre moscas y pérdida de kilos">
+        <span class="play" aria-hidden="true"></span>
+        <span class="chip">Reels técnicos</span>
+        <span class="stat"><b>+846.000</b>reproducciones en 18 reels técnicos, en dos semanas</span>
+      </div>
+      <div><img src="img/redes/cpbio-destete.jpg" alt="Carrusel técnico sobre el destete del lechón"><span class="chip">Diseño con idea</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="rubros" aria-label="Rubros en los que trabajamos">
+  <div class="track" id="track"></div>
+</div>
+
+<section class="band clientes" aria-labelledby="t-cli">
+  <div class="wrap">
+    <p id="t-cli">Empresas que confiaron en Tinta Rural</p>
+    <div class="logos" id="logos"></div>
+  </div>
+</section>
+
+<section class="band redes" id="redes">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="tag">Gestión de redes</span><h2>Contenido que el productor <span>frena a mirar.</span></h2></div>
+      <p class="lead">Es el corazón de lo que hacemos. Planificamos, diseñamos, escribimos y publicamos cada mes, con contenido técnico revisado por especialistas y un reporte de lo que funcionó.</p>
+    </div>
+  </div>
+  <div class="feedwrap">
+    <div class="feed" id="feed" tabindex="0" aria-label="Publicaciones que hicimos para nuestros clientes"></div>
+    <div class="feednav"><button type="button" id="fprev" aria-label="Anterior">‹</button><button type="button" id="fnext" aria-label="Siguiente">›</button></div>
+  </div>
+  <div class="wrap rgrid">
+    <div class="incl rv">
+      <h3>Qué incluye la gestión mensual</h3>
+      <ul id="incl"></ul>
+    </div>
+    <div class="rnums" id="rnums"></div>
+  </div>
+</section>
+
+<section class="band serv" id="servicios">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="tag">Otros servicios</span><h2>Todo lo que hace una agencia, <span>con un equipo que entiende tu negocio.</span></h2></div>
+      <p class="lead">Además de las redes, todo lo que tu marca necesita para comunicar bien, en la pantalla y en el campo, sea cual sea tu rubro dentro del agro.</p>
+    </div>
+    <div class="sgrid" id="sgrid"></div>
+    <div class="mas rv" id="mas"></div>
+  </div>
+</section>
+
+
+<section class="band intl" id="internacional">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="tag">Marcas internacionales</span><h2>Tu agencia local <span>en Latinoamérica.</span></h2></div>
+      <div class="intl-lead">
+        <p class="lead">¿Tu empresa llega a Argentina o a Latinoamérica con productos para el agro? Somos tu equipo en la región: adaptamos tu comunicación global al productor local, en su idioma y con el mismo rigor técnico.</p>
+        <p class="en" lang="en">Local agri-marketing agency for global brands entering Latin America.</p>
+      </div>
+    </div>
+    <div class="igrid" id="igrid"></div>
+    <div class="ictas rv"><a class="btn b-osc" href="#agenda">Hablemos de tu lanzamiento</a><a class="btn b-line" href="https://api.whatsapp.com/send/?phone=5493512164629">Escribinos por WhatsApp</a></div>
+  </div>
+</section>
+
+<section class="band webs" id="webs">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="tag">Diseño y desarrollo web</span><h2>Sitios que presentan <span>tu empresa y venden.</span></h2></div>
+      <p class="lead">Diseño exclusivo, adaptado a celulares, con formulario de contacto e imágenes y videos optimizados. Entrá y recorrelos.</p>
+    </div>
+    <div class="wgrid" id="wgrid"></div>
+  </div>
+</section>
+
+<section class="band conil" id="conil">
+  <img class="iso" src="img/favicon.png" alt="">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="tag">Cobertura de eventos</span><h2>CONIL · Congreso Internacional de Lechería <span>— press partner.</span></h2></div>
+      <p class="lead">Diseñamos la gráfica del congreso y lo cubrimos de punta a punta: banners, pantallas, señalética, fotos, video y contenido técnico para redes.</p>
+    </div>
+    <div class="cg" id="cg"></div>
+    <div class="hits"><span>Gráfica del evento</span><span>Pantallas y escenario</span><span>Video del evento</span><span>Fotografía</span><span>Contenido para redes</span></div>
+  </div>
+</section>
+
+<section class="band" id="grafica">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="tag">Gráfica, stands y branding</span><h2>Gráfica para exposiciones, <span>stands y marcas.</span></h2></div>
+      <p class="lead">Banners para exposiciones, roll-ups, stands, identidades de marca, catálogos y cuadernillos impresos, y producción de contenido. Tocá una foto para verla grande.</p>
+    </div>
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+
+<section class="band" id="proceso">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="tag">Cómo trabajamos</span><h2>Cinco etapas, <span>un reporte claro cada mes.</span></h2></div>
+      <p class="lead">Cada acción se respalda con métricas: qué funcionó, qué no y qué hacemos después.</p>
+    </div>
+    <ol class="pasos rv" id="pasos"></ol>
+  </div>
+</section>
+
+<section class="band res" id="resultados">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="tag">Resultados</span><h2>Una sola pieza <span>también suma.</span></h2></div>
+      <p class="lead">Instagram orgánico, medido con Metricool en noviembre de 2026, en una cuenta de contenido técnico gestionada por nosotras.</p>
+    </div>
+    <div class="nums" id="nums"></div>
+    <div class="quotes" id="quotes"></div>
+  </div>
+</section>
+
+<section class="band" id="equipo">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="tag">Quiénes lideran Tinta Rural</span><h2>Ciencia, estrategia y diseño <span>en la misma mesa.</span></h2></div>
+      <p class="lead">Un equipo interdisciplinario que habla el lenguaje técnico de tu empresa y lo convierte en comunicación que se entiende.</p>
+    </div>
+    <div class="team" id="team"></div>
+  </div>
+</section>
+
+<section class="band faq" id="preguntas">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="tag">Preguntas frecuentes</span><h2>Lo que nos preguntan <span>antes de empezar.</span></h2></div>
+      <p class="lead">Si tenés otra duda, escribinos por WhatsApp o agendá una reunión.</p>
+    </div>
+    <div class="fqs">
+      <details class="fq"><summary>¿Qué es Tinta Rural?</summary><p>Tinta Rural es una agencia de marketing agropecuario de Argentina. Combina conocimiento técnico del sector con estrategia de marketing digital y diseño, para que las empresas del agro comuniquen con claridad y consigan resultados medibles.</p></details>
+      <details class="fq"><summary>¿Qué servicios ofrece una agencia de marketing agropecuario como Tinta Rural?</summary><p>Gestión de redes sociales, contenido técnico y reels, estrategia y consultoría, publicidad digital en Meta y Google, diseño y desarrollo web, branding, gráfica para exposiciones y stands, catálogos impresos, email marketing, lead magnets, fotografía y video, cobertura de eventos y reportes de métricas.</p></details>
+      <details class="fq"><summary>¿Con qué rubros del agro trabajan?</summary><p>Trabajamos para todo el agro: ganadería de carne, lechería, producción porcina, avicultura, nutrición animal, sanidad animal, genética, animales de compañía y agricultura, entre otros. Si tu empresa produce, vende o enseña algo para el campo, podemos comunicarlo.</p></details>
+      <details class="fq"><summary>¿Trabajan con empresas internacionales que quieren llegar a Latinoamérica?</summary><p>Sí. Somos la agencia local de marcas que llegan a Argentina y Latinoamérica con productos para el agro: adaptamos su comunicación global al productor de la región, en español y con rigor técnico, y nos encargamos de las redes, la pauta, la gráfica y los eventos en el territorio.</p></details>
+      <details class="fq"><summary>¿Cómo cuidan la calidad técnica del contenido?</summary><p>Cada pieza pasa por un equipo interdisciplinario. La información técnica la valida nuestra dirección técnica, a cargo de la Dra. Laura Galotta, veterinaria y doctora en Ciencias Veterinarias; la estrategia y el diseño se trabajan en conjunto para que el mensaje sea claro, preciso y útil para el productor, sin simplificar de más.</p></details>
+      <details class="fq"><summary>¿Cómo se mide el trabajo en redes?</summary><p>Cada mes entregamos un reporte con alcance, reproducciones, interacciones y crecimiento de seguidores, medidos con Metricool, junto con lo que funcionó y los próximos pasos.</p></details>
+      <details class="fq"><summary>¿Cómo empiezo a trabajar con Tinta Rural?</summary><p>Agendá una reunión de 30 minutos desde esta página o escribinos por WhatsApp al +54 351 2164629. Hacemos un diagnóstico de tu marca y te enviamos una propuesta a medida.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band contacto" id="contacto">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="tag">Contacto</span><h2>Hablemos de <span>tu proyecto.</span></h2></div>
+      <p class="lead">Elegí día y horario para una reunión de 30 minutos, o escribinos y te respondemos con una propuesta a medida.</p>
+    </div>
+    <div class="cgrid">
+      <div class="agenda" id="agenda">
+        <div class="ag-top"><b>Agendá una reunión</b><span>30 minutos · videollamada</span></div>
+        <div class="cal"><iframe src="https://calendly.com/equipo-tintarural/30min?hide_event_type_details=1&amp;hide_gdpr_banner=1&amp;primary_color=0f3834" title="Calendario para agendar una reunión con Tinta Rural" loading="lazy"></iframe></div>
+        <a class="btn b-osc" href="https://calendly.com/equipo-tintarural/30min">Abrir el calendario</a>
+      </div>
+      <div>
+        <form id="form" novalidate>
+          <b style="font-size:22px">O escribinos</b>
+          <div class="row">
+            <label>Nombre<input id="f-nom" name="nombre" autocomplete="name" required></label>
+            <label>Empresa<input id="f-emp" name="empresa" autocomplete="organization"></label>
+          </div>
+          <label>¿Qué necesitás?
+            <select id="f-serv" name="servicio"><option>Gestión de redes</option><option>Contenido técnico</option><option>Sitio web</option><option>Branding</option><option>Gráfica y stands</option><option>Cobertura de un evento</option><option>Estrategia completa</option><option>Otro</option></select>
+          </label>
+          <label>Mensaje<textarea id="f-msg" name="mensaje" placeholder="Rubro, objetivos, plazos…"></textarea></label>
+          <button class="btn b-ama" type="submit" style="justify-self:start">Enviar por WhatsApp</button>
+          <p class="nota" id="f-nota" aria-live="polite">Se abre WhatsApp con tu mensaje listo para enviar.</p>
+        </form>
+        <div class="datos">
+          <div><small>WhatsApp</small><a href="https://api.whatsapp.com/send/?phone=5493512164629">+54 351 2164629</a></div>
+          <div><small>Correo</small><a href="mailto:lara@tintarural.com.ar">lara@tintarural.com.ar</a></div>
+          <div><small>Redes</small><a href="https://www.instagram.com/tintarural/">@tintarural</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="img/tr-logo-blanco.png" alt="Tinta Rural · Agencia de Marketing">
+    <ul>
+      <li><a href="https://www.instagram.com/tintarural/">Instagram</a></li>
+      <li><a href="https://www.facebook.com/tintarural">Facebook</a></li>
+      <li><a href="https://www.linkedin.com/company/tinta-rural/">LinkedIn</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <p class="cr">© 2026 Tinta Rural · Agencia de marketing agropecuario en Argentina y Latinoamérica · www.tintarural.com.ar</p>
+  </div>
+</footer>
+
+<a class="wa" href="https://api.whatsapp.com/send/?phone=5493512164629" aria-label="Escribinos por WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>
+</a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <div><img id="lb-img" alt=""><p id="lb-cap"></p></div>
+  <button class="x" aria-label="Cerrar">×</button>
+  <button class="pv" aria-label="Anterior">‹</button>
+  <button class="nx" aria-label="Siguiente">›</button>
+</div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const leaf='<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C5 10 11 5 20 4c0 9-5 15-14 15z" fill="#87f394" stroke="#0f3834" stroke-width="1.6"/><path d="M5 19l8-8" stroke="#0f3834" stroke-width="1.6"/></svg>';
+
+
+const feed=[
+ ['after-toros.jpg','After Ganadero','Reel técnico · reproducción','reel'],
+ ['adl-curso.jpg','Formación en lechería','Lanzamiento de curso'],
+ ['cpbio-uniformidad.jpg','Salud y nutrición animal','Carrusel técnico · aves'],
+ ['nexo-mortalidad.jpg','Formación en producción porcina','Carrusel técnico'],
+ ['dansa-calidad.jpg','Nutrición y sanidad animal','Efeméride institucional'],
+ ['profeed-ganaderia.jpg','Nutrición animal','Día de la Ganadería'],
+ ['avd-siembra.jpg','Producción agrícola','Campaña de siembra'],
+ ['adl-ventilacion.jpg','Formación en lechería','Lead magnet · guía de ventilación'],
+ ['cpbio-barrera.jpg','Salud y nutrición animal','Carrusel técnico · porcinos'],
+ ['nexo-cohorte.jpg','Formación en producción porcina','Lanzamiento de cohorte'],
+ ['dansa-expo.jpg','Nutrición y sanidad animal','Cobertura en Expo Rural'],
+ ['dansa-25.jpg','Nutrición y sanidad animal','Pieza institucional']
+];
+$('#feed').innerHTML=feed.map(([i,c,t,k])=>`<figure class="post ${k||''}"><div class="pic"><img src="img/redes/${i}" alt="${c}: ${t}" loading="lazy">${k?'<span class="badge">Reel</span>':''}</div><figcaption><b>${c}</b><span>${t}</span></figcaption></figure>`).join('');
+const fd=$('#feed');const fstep=d=>fd.scrollBy({left:d*(fd.querySelector('.post').offsetWidth+18),behavior:'smooth'});
+$('#fprev').onclick=()=>fstep(-1);$('#fnext').onclick=()=>fstep(1);
+fd.addEventListener('keydown',e=>{if(e.key==='ArrowRight')fstep(1);if(e.key==='ArrowLeft')fstep(-1)});
+const incl=['Estrategia y calendario mensual','Diseño de posts, carruseles e historias','Guion, animación y edición de reels','Copys técnicos revisados por especialistas','Publicación y gestión de la comunidad','Pauta en Meta para llegar a más productores','Reporte mensual con métricas y próximos pasos'];
+$('#incl').innerHTML=incl.map(t=>`<li>${leaf}<span>${t}</span></li>`).join('');
+
+const intl=[
+ ['Contenido adaptado a la región','Llevamos tus materiales técnicos globales al español del productor latinoamericano, revisados por especialistas y ajustados a los sistemas productivos y la época del año del hemisferio sur.'],
+ ['Redes y pauta locales','Gestionamos tus cuentas para la región y campañas en Meta y Google segmentadas por país, con reportes claros para tu casa matriz.'],
+ ['Presencia en exposiciones y eventos','Gráfica, stands, catálogos y cobertura de exposiciones, congresos y jornadas del sector.'],
+ ['Un equipo que conoce el campo','Ciencia veterinaria, marketing agropecuario y diseño en la misma mesa. Te acompañamos desde el lanzamiento y en el día a día.']
+];
+$('#igrid').innerHTML=intl.map(([t,d])=>`<article class="ic rv">${leaf.replace('width="22" height="22"','width="40" height="40"')}<h3>${t}</h3><p>${d}</p></article>`).join('');
+
+const rubros=['Bovinos de carne','Bovinos de leche','Porcinos','Aves','Nutrición animal','Sanidad animal','Genética','Animales de compañía','Agricultura','Todo el agro'];
+$('#track').innerHTML=[...rubros,...rubros].map(r=>`<span>${r}</span>`).join('');
+
+const clientes=[['el-palenque','El Palenque'],['cpbio','CPBIO'],['profeed','Profeed'],['academia-de-lecheria','Academia de Lechería'],['dansa','Dansa S.A.'],['produgenes','Produgenes'],['balchem','Balchem'],['nexo-porcino','Nexo Porcino'],['don-lucas','Don Lucas'],['genofeed','Genofeed']];
+$('#logos').innerHTML=clientes.map(([f,n])=>`<img src="logos/${f}.png" alt="${n}" loading="lazy">`).join('');
+
+const serv=[
+ ['Contenido técnico','Información precisa, explicada con claridad: reels, entrevistas y piezas que el productor entiende de una.','contenido-grabacion.jpg'],
+ ['Cobertura de eventos','Jornadas, congresos y exposiciones: diseño, foto, video y contenido técnico.','conil-pantalla.jpg'],
+ ['Gráfica y stands','Banners, roll-ups, señalética y stands que se ven desde lejos.','nexo-banner-card.jpg'],
+ ['Branding','Identidad, manual de marca y aplicaciones.','nexo-identidad.jpg']
+];
+$('#sgrid').innerHTML=serv.map(([t,d,i,c])=>`<article class="card rv ${c||''}"><div class="ph"><img src="img/${i}" alt="${t}" loading="lazy"></div><div class="tx"><h3>${t}</h3><p>${d}</p></div></article>`).join('');
+
+const mas=[['Estrategia y consultoría','Diagnóstico de marca y plan de comunicación.'],['Fotografía y video','Sesiones de fotos y grabaciones con los técnicos de tu empresa, en el campo o en el evento.'],['Publicidad digital','Campañas en Meta y Google con objetivo comercial.'],['Email marketing','Newsletters y secuencias para tus clientes.'],['Lead magnets','Guías, e-books y cursos que captan contactos.'],['Métricas y reportes','Qué funcionó, qué no y qué hacemos después.'],['Merchandising','Objetos de marca para tus clientes y eventos.']];
+$('#mas').innerHTML=mas.map(([t,d])=>`<div>${leaf}<b>${t}</b><span>${d}</span></div>`).join('');
+
+const pasos=[['Diagnóstico','Marca, posición y objetivos.'],['Estrategia','Público, mensaje y canales.'],['Producción','Diseño, contenido y campañas.'],['Difusión','Redes, pauta y email.'],['Medición','Reportes y mejora continua.']];
+$('#pasos').innerHTML=pasos.map(([t,d])=>`<li><b>${t}</b><span>${d}</span></li>`).join('');
+
+const webs=[['Profeed','pro-feed.com.ar','https://pro-feed.com.ar/','web-profeed.jpg'],['Nexo Porcino · Diplomatura','diploporcina.com.ar','https://diploporcina.com.ar/','web-diploporcina.jpg'],['Academia de Lechería','academiadelecheria.com','https://academiadelecheria.com/','web-adl.jpg']];
+$('#wgrid').innerHTML=webs.map(([n,u,h,i,c])=>`<a class="brw rv ${c||''}" ${h?`href="${h}"`:''}><div class="bar"><i></i><i></i><i></i><em>${u}</em></div><img src="img/${i}" alt="Sitio de ${n}" loading="lazy"><div class="cap">${n}${h?'<span>Visitar →</span>':''}</div></a>`).join('');
+
+const conil=[['conil-escenario-press.jpg','Escenario principal con Tinta Rural como press partner','a'],['conil-auditorio.jpg','Pantalla del auditorio','b'],['conil-banners-ingreso.jpg','Banners de ingreso'],['conil-stand.jpg','Espacio de Academia de Lechería'],['conil-pantalla.jpg','Pantallas de difusión','f']];
+$('#cg').innerHTML=conil.map(([i,c,k],n)=>`<button class="${k||''}" data-g="conil" data-i="${n}" aria-label="Ampliar: ${c}"><img src="img/${i}" alt="${c}" loading="lazy"></button>`).join('');
+
+const gal=[
+ ['palenque-banner-2.jpg','El Palenque','Banners para la Expo Rural','banners'],
+ ['fotografia-contenido.jpg','Producción de contenido','Fotografía en campo para redes','contenido'],
+ ['nexo-identidad.jpg','Nexo Porcino','Identidad de marca','branding'],
+ ['vid:dansa-stand','Dansa S.A.','Stand en armado','stands'],
+ ['dansa-stand.jpg','Dansa S.A.','Stand de exposición','stands'],
+ ['palenque-banner-3.jpg','El Palenque','El ciclo de la eficiencia, a escala','banners'],
+ ['dansa-sticker.jpg','Dansa S.A.','Identificación de producto','branding'],
+ ['contenido-entrevista.jpg','Nexo Porcino','Generación de contenido: entrevistas para redes','contenido'],
+ ['palenque-banner-1.jpg','El Palenque','Banners en exposición','banners'],
+ ['nexo-banner-1.jpg','Nexo Porcino','Gráfica en evento','banners'],
+ ['adl-cuadernillo.jpg','Academia de Lechería','Cuadernillo impreso para curso','branding'],
+ ['produgenes-catalogo-impreso.jpg','Produgenes','Catálogo de toros impreso','branding'],
+ ['balchem-rollups-hall.jpg','Balchem','Roll-ups en congreso','banners'],
+ ['nexo-banner-2.jpg','Nexo Porcino','Banner para Porci Forum','banners']
+];
+let gi=0;
+$('#gal').innerHTML=gal.map(([s,c,d,k])=>{
+  if(s.startsWith('vid:')){const v=s.slice(4);return `<figure class="gi vid" data-k="${k}"><video src="video/${v}.mp4" poster="video/${v}-poster.jpg" muted loop playsinline autoplay aria-label="${c}: ${d}"></video><figcaption><b>${c}</b>${d}</figcaption></figure>`}
+  return `<figure class="gi" data-k="${k}" data-g="gal" data-i="${gi++}" tabindex="0" role="button" aria-label="Ampliar: ${c}, ${d}"><img src="img/${s}" alt="${c}: ${d}" loading="lazy"><figcaption><b>${c}</b>${d}</figcaption></figure>`;
+}).join('');
+
+const top=[['+846.000','reproducciones en 18 reels técnicos, en dos semanas.','y'],['x2,9','seguidores en un mes, en una empresa de salud y nutrición animal (de 468 a 1.366).'],['+31 %','seguidores en cuatro semanas en una cuenta de formación técnica, con reels.'],['+2.389','seguidores nuevos en un mes, sumando esas dos cuentas de clientes.']];
+$('#rnums').innerHTML=top.map(([n,t,c])=>`<div class="num rv ${c||''}"><b>${n}</b><span>${t}</span></div>`).join('');
+const nums=[['226.908','reproducciones de un solo reel técnico.'],['188.383','personas alcanzadas con un solo reel.'],['10.458','interacciones en un solo reel.'],['+9.000','seguidores nuevos en tres semanas, en una cuenta de contenido técnico.']];
+$('#nums').innerHTML=nums.map(([n,t,c])=>`<div class="num rv ${c||''}"><b>${n}</b><span>${t}</span></div>`).join('');
+
+const quotes=['Hola chicas, armemos una reunión entre nosotras para ver la estrategia de estos últimos meses. ¡Venimos muy bien! Gracias por su enorme y hermoso trabajo.','Muchas gracias a las genias del team de Tinta Rural. Muy apreciado saludo y gracias por sus creaciones.','Gracias por el trabajo, el stand, la ayuda, el aguante. Llegamos con todo súper a tiempo. ¡Hermoso laburo!','I feel it\'s done very well. Thank you very much for your meticulous production.'];
+const firmas=['Academia de Lechería','Profeed','Dansa S.A.','CPBIO'];
+$('#quotes').innerHTML=quotes.map((q,i)=>`<blockquote class="q rv" style="margin:0"><p>${q}</p><small>${firmas[i]}</small></blockquote>`).join('');
+
+const team=[['LG','Ciencia','Dra. Laura Galotta','Veterinaria y doctora en Ciencias Veterinarias. Dirección técnica del contenido.'],['LL','Estrategia','Lara León','Especialista en marketing agropecuario. Dirección de cuentas y estrategia.'],['YC','Diseño','Yazmín Cid','Diseñadora gráfica, especialista en comunicación visual agropecuaria. Dirección gráfica y audiovisual.']];
+$('#team').innerHTML=team.map(([a,r,n,d])=>`<article class="pers rv"><div class="av">${a}</div><em>${r}</em><h3>${n}</h3><p>${d}</p></article>`).join('');
+
+// lightbox
+const sets={conil:conil.map(([i,c])=>[i,c]),gal:gal.filter(g=>!g[0].startsWith('vid:')).map(([i,c,d])=>[i,c+' · '+d])};
+let cur=null,idx=0;const lb=$('#lb');
+const show=()=>{const [i,c]=sets[cur][idx];$('#lb-img').src='img/'+i;$('#lb-img').alt=c;$('#lb-cap').textContent=c};
+const open=(g,i)=>{cur=g;idx=+i;show();lb.classList.add('on');lb.querySelector('.x').focus()};
+const close=()=>lb.classList.remove('on');
+const step=d=>{idx=(idx+d+sets[cur].length)%sets[cur].length;show()};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-g]');if(t)open(t.dataset.g,t.dataset.i)});
+document.addEventListener('keydown',e=>{
+  if(lb.classList.contains('on')){if(e.key==='Escape')close();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1);return}
+  const t=e.target.closest&&e.target.closest('.gi[data-g]');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(t.dataset.g,t.dataset.i)}});
+lb.querySelector('.x').onclick=close;lb.querySelector('.pv').onclick=()=>step(-1);lb.querySelector('.nx').onclick=()=>step(1);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+
+// menu
+const mb=$('.menu'),nl=$('#nav');
+mb.addEventListener('click',()=>{const o=nl.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+nl.addEventListener('click',e=>{if(e.target.tagName==='A'){nl.classList.remove('open');mb.setAttribute('aria-expanded',false)}});
+
+// form → WhatsApp
+$('#form').addEventListener('submit',e=>{e.preventDefault();
+  const nom=$('#f-nom').value.trim();
+  if(!nom){$('#f-nota').textContent='Escribí tu nombre para que sepamos con quién hablamos.';$('#f-nom').focus();return}
+  const txt=`Hola Tinta Rural, soy ${nom}${$('#f-emp').value.trim()?' de '+$('#f-emp').value.trim():''}. Me interesa: ${$('#f-serv').value}. ${$('#f-msg').value.trim()}`;
+  const url='https://api.whatsapp.com/send/?phone=5493512164629&text='+encodeURIComponent(txt);
+  const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+  $('#f-nota').textContent='Listo: se abrió WhatsApp con tu mensaje. Si no se abrió, escribinos al +54 351 2164629.';});
+
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>
